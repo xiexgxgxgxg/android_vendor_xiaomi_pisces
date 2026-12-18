@@ -6,10 +6,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pisces/proprietary/bin/cluster_set.sh:system/bin/cluster_set.sh \
     vendor/xiaomi/pisces/proprietary/bin/glgps_nvidiaTegra2android:system/bin/glgps_nvidiaTegra2android \
     vendor/xiaomi/pisces/proprietary/bin/gpslogd:system/bin/gpslogd \
-    vendor/xiaomi/pisces/proprietary/bin/i2cdetect:system/bin/i2cdetect \
-    vendor/xiaomi/pisces/proprietary/bin/i2cdump:system/bin/i2cdump \
-    vendor/xiaomi/pisces/proprietary/bin/i2cget:system/bin/i2cget \
-    vendor/xiaomi/pisces/proprietary/bin/i2cset:system/bin/i2cset \
     vendor/xiaomi/pisces/proprietary/bin/immvibed:system/bin/immvibed \
     vendor/xiaomi/pisces/proprietary/bin/input_cfboost_init.sh:system/bin/input_cfboost_init.sh \
     vendor/xiaomi/pisces/proprietary/bin/inv_self_test:system/bin/inv_self_test \
@@ -198,5 +194,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pisces/proprietary/vendor/firmware/bcm43341/fw_bcmdhd_mfg.bin:system/vendor/firmware/bcm43341/fw_bcmdhd_mfg.bin \
     vendor/xiaomi/pisces/proprietary/vendor/firmware/bcm43341/fw_bcmdhd_p2p.bin:system/vendor/firmware/bcm43341/fw_bcmdhd_p2p.bin \
     vendor/xiaomi/pisces/proprietary/vendor/firmware/tlv320aic3262_fw_v1.bin:system/vendor/firmware/tlv320aic3262_fw_v1.bin \
-    vendor/xiaomi/pisces/proprietary/vendor/lib/hw/power.pisces.so:system/vendor/lib/hw/power.pisces.so \
-    vendor/xiaomi/pisces/proprietary/lib/libstdc++.so:system/lib/libstdc++.so
+    vendor/xiaomi/pisces/proprietary/vendor/lib/hw/power.pisces.so:system/vendor/lib/hw/power.pisces.so
+
+# Android 11 looks for the EGL driver in /vendor. The Tegra GLES loaders
+# also dlopen the absolute /system/lib/egl/libEGL_tegra.so path.
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*.so,vendor/xiaomi/pisces/proprietary/lib/egl,$(TARGET_COPY_OUT_VENDOR)/lib/egl)
