@@ -95,7 +95,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pisces/proprietary/lib/libnvcapclk.so:system/lib/libnvcapclk.so \
     vendor/xiaomi/pisces/proprietary/lib/libnvcms.so:system/lib/libnvcms.so \
     vendor/xiaomi/pisces/proprietary/lib/libnvcontrol_jni.so:system/lib/libnvcontrol_jni.so \
-    vendor/xiaomi/pisces/proprietary/lib/libnvcpl.so:system/lib/libnvcpl.so \
     vendor/xiaomi/pisces/proprietary/lib/libnvddk_2d.so:system/lib/libnvddk_2d.so \
     vendor/xiaomi/pisces/proprietary/lib/libnvddk_2d_v2.so:system/lib/libnvddk_2d_v2.so \
     vendor/xiaomi/pisces/proprietary/lib/libnvfusebypass.so:system/lib/libnvfusebypass.so \
