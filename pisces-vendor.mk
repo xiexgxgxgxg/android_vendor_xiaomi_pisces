@@ -68,10 +68,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pisces/proprietary/lib/hw/nfc_nci_nfca.default.so:system/lib/hw/nfc_nci_nfca.default.so \
     vendor/xiaomi/pisces/proprietary/lib/hw/sensors.pisces.so:system/lib/hw/sensors.pisces.so \
     vendor/xiaomi/pisces/proprietary/lib/libDiracAPI_SHARED.so:system/lib/libDiracAPI_SHARED.so \
-    vendor/xiaomi/pisces/proprietary/lib/libFaceProc.so:system/lib/libFaceProc.so \
     vendor/xiaomi/pisces/proprietary/lib/libardrv_dynamic.so:system/lib/libardrv_dynamic.so \
     vendor/xiaomi/pisces/proprietary/lib/libaudioavp.so:system/lib/libaudioavp.so \
-    vendor/xiaomi/pisces/proprietary/lib/libbeautify.so:system/lib/libbeautify.so \
     vendor/xiaomi/pisces/proprietary/lib/libbt-client-api.so:system/lib/libbt-client-api.so \
     vendor/xiaomi/pisces/proprietary/lib/libcgdrv.so:system/lib/libcgdrv.so \
     vendor/xiaomi/pisces/proprietary/lib/libcplconnectclient.so:system/lib/libcplconnectclient.so \
@@ -144,7 +142,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pisces/proprietary/lib/libnvwsi.so:system/lib/libnvwsi.so \
     vendor/xiaomi/pisces/proprietary/lib/libopencv24_tegra.so:system/lib/libopencv24_tegra.so \
     vendor/xiaomi/pisces/proprietary/lib/libpowerservice_client.so:system/lib/libpowerservice_client.so \
-    vendor/xiaomi/pisces/proprietary/lib/libril-xiaomi-sprd.so:system/lib/libril-xiaomi-sprd.so \
+    vendor/xiaomi/pisces/proprietary/lib/libril-xiaomi-sprd-compat.so:system/lib/libril-xiaomi-sprd.so \
     vendor/xiaomi/pisces/proprietary/lib/librm31080.so:system/lib/librm31080.so \
     vendor/xiaomi/pisces/proprietary/lib/librm_ts_service.so:system/lib/librm_ts_service.so \
     vendor/xiaomi/pisces/proprietary/lib/libsensors.base.so:system/lib/libsensors.base.so \
